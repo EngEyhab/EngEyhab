@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Ehab Ahmed 👋
 
-<!--
-**EngEyhab/EngEyhab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior .NET Developer with 7+ years of experience building large-scale government and healthcare platforms, currently serving as a Technical Lead.
 
-Here are some ideas to get you started:
+## Tech Stack
+- .NET / ASP.NET Core
+- SQL Server
+- Power BI
+- REST APIs
+- Modular Monolith Architecture
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Key Projects
+- Integrated Health System Platform
+- Vaccination Management Systems
+- Travel Disease Screening Systems
+- Government Citizen Engagement Platforms
+
+## Contact
+LinkedIn: https://linkedin.com/in/engeyhab
+Email: ehab.ea814@gmail.com
